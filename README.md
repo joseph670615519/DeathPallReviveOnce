@@ -1,6 +1,8 @@
 # Death Pall Revive Once
 
-A RimWorld 1.6 mod that stops the Anomaly DLC's Death Pall event from resurrecting the same corpse over and over.
+A RimWorld 1.6 mod for the Anomaly DLC. The dead rise once as shamblers. Kill the shambler, and it stays dead for good.
+
+Made for permanent Death Pall playthroughs: a Walking Dead-style world where everyone turns when they die, without having to kill the same zombies over and over.
 
 In vanilla, Death Pall raises every outdoor corpse as a shambler, and once you kill that shambler its corpse can be raised again, forever. With this mod:
 

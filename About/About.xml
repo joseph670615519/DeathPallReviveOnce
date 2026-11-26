@@ -6,7 +6,9 @@
   <supportedVersions>
     <li>1.6</li>
   </supportedVersions>
-  <description>Stops the Death Pall event from re-resurrecting the same corpse forever.
+  <description>The dead rise once as shamblers. Kill the shambler, and it stays dead for good.
+
+Made for permanent Death Pall playthroughs: a Walking Dead-style world where everyone turns when they die, without having to kill the same zombies over and over.
 
 Vanilla Death Pall keeps reviving any corpse left outdoors as a shambler, including the same one over and over. With this mod:
 
