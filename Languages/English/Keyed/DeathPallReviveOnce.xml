@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DeathPallReviveOnce_ModName>Death Pall Revive Once</DeathPallReviveOnce_ModName>
+  <DeathPallReviveOnce_PreventLabel>Prevent Death Pall from re-reviving shambler corpses</DeathPallReviveOnce_PreventLabel>
+  <DeathPallReviveOnce_PreventTooltip>When enabled, the Death Pall event will only raise corpses that have not previously been a shambler. A corpse killed once as a shambler stays dead.
+
+Disable this to restore vanilla Death Pall behavior, where any outdoor corpse keeps being revived for the duration of the event.</DeathPallReviveOnce_PreventTooltip>
+</LanguageData>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Death Pall Revive Once</name>
+  <packageId>joed.deathpallreviveonce</packageId>
+  <author>joed</author>
+  <supportedVersions>
+    <li>1.6</li>
+  </supportedVersions>
+  <description>Stops the Death Pall event from re-resurrecting the same corpse forever.
+
+Vanilla Death Pall keeps reviving any corpse left outdoors as a shambler, including the same one over and over. With this mod:
+
+- Non-void corpses (colonists, raiders, wild animals, etc.) still get raised once as a shambler the first time Death Pall catches them. This is unchanged from vanilla.
+- Once that shambler is killed, its corpse is now a void corpse (it has the ShamblerCorpse hediff), and Death Pall will no longer touch it.
+- Already-void creatures such as shamblers, shambler animals, and other shambler corpses are also ignored.
+
+Net effect: a raider you forgot to bury rises once, you kill the shambler, and it stays dead. No more infinite loops.
+
+Implemented as a tiny Harmony postfix on MutantUtility.CanResurrectAsShambler that returns false when the corpse already has the vanilla ShamblerCorpse hediff. Other shambler sources (deadlife dust, deadlife packs, shambler swarms) are not affected because they use a different code path.
+
+Includes an in-game toggle in Options &gt; Mod Settings if you want to flip back to vanilla behavior.
+
+Requires the Anomaly DLC.
+
+Safe to add to existing saves. Safe to remove (no custom defs or saved data beyond the bool setting).</description>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+      <downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>Ludeon.RimWorld</li>
+    <li>Ludeon.RimWorld.Anomaly</li>
+    <li>Brrainz.HarmonyMod</li>
+  </loadAfter>
+</ModMetaData>
