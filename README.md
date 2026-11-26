@@ -28,7 +28,7 @@ Safe to add to or remove from an existing save.
 
 ## Installing
 
-Copy this folder into `RimWorld/Mods`, then enable **Death Pall Revive Once** in the in-game Mods menu, below Harmony and Anomaly.
+Subscribe on the [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3846219780), or copy this folder into `RimWorld/Mods`. Then enable **Death Pall Revive Once** in the in-game Mods menu, below Harmony and Anomaly.
 
 ## Building from source
 
